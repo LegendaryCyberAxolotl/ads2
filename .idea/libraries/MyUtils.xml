@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="MyUtils">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../MyUtils/out/artifacts/MyUtils_jar/MyUtils.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
